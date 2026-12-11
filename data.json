@@ -1,0 +1,230 @@
+{
+  "atualizado_em": "11/12/2026",
+  "premiacoes": [
+    {
+      "premiacao": "RIBA International Awards for Excellence / International Prize",
+      "regiao": "Internacional",
+      "inscricoes": "Abertas até 14/01/2027",
+      "periodicidade": "Bienal (International Prize)",
+      "organizador": "Royal Institute of British Architects (RIBA)",
+      "site_label": "riba.org",
+      "site_url": "https://www.riba.org/explore/awards/"
+    },
+    {
+      "premiacao": "Architizer A+Awards",
+      "regiao": "Internacional",
+      "inscricoes": "Prazo principal encerrado em 04/12/2026. PREVISÃO: prazo final no fim de janeiro/2027 e prorrogado no fim de fevereiro/2027",
+      "periodicidade": "Anual",
+      "organizador": "Architizer",
+      "site_label": "awards.architizer.com",
+      "site_url": "https://awards.architizer.com"
+    },
+    {
+      "premiacao": "ArchDaily Building of the Year",
+      "regiao": "Internacional",
+      "inscricoes": "Sem inscrição (indicação e voto dos leitores). PREVISÃO: janeiro e fevereiro/2027",
+      "periodicidade": "Anual",
+      "organizador": "ArchDaily",
+      "site_label": "boty.archdaily.com",
+      "site_url": "https://boty.archdaily.com"
+    },
+    {
+      "premiacao": "Dezeen Awards",
+      "regiao": "Internacional",
+      "inscricoes": "PREVISÃO: abertura em fevereiro/2027; prazos em março, maio e junho/2027",
+      "periodicidade": "Anual",
+      "organizador": "Dezeen",
+      "site_label": "dezeen.com/awards",
+      "site_url": "https://www.dezeen.com/awards/"
+    },
+    {
+      "premiacao": "World Architecture Festival (WAF)",
+      "regiao": "Internacional",
+      "inscricoes": "PREVISÃO: março a maio/2027",
+      "periodicidade": "Anual",
+      "organizador": "World Architecture Festival",
+      "site_label": "worldarchitecturefestival.com",
+      "site_url": "https://www.worldarchitecturefestival.com"
+    },
+    {
+      "premiacao": "ICONIC AWARDS: Innovative Architecture",
+      "regiao": "Internacional",
+      "inscricoes": "PREVISÃO: até maio/2027",
+      "periodicidade": "Anual",
+      "organizador": "German Design Council",
+      "site_label": "german-design-council.de",
+      "site_url": "https://www.german-design-council.de"
+    },
+    {
+      "premiacao": "AR House",
+      "regiao": "Internacional",
+      "inscricoes": "PREVISÃO: até julho/2027",
+      "periodicidade": "Anual",
+      "organizador": "The Architectural Review",
+      "site_label": "architectural-review.com",
+      "site_url": "https://www.architectural-review.com"
+    },
+    {
+      "premiacao": "Prix Versailles",
+      "regiao": "Internacional",
+      "inscricoes": "12ª edição aberta desde 29/06/2026; prazo a confirmar no site",
+      "periodicidade": "Anual",
+      "organizador": "World Prix Versailles Organization",
+      "site_label": "prix-versailles.com",
+      "site_url": "https://www.prix-versailles.com"
+    },
+    {
+      "premiacao": "iF Design Award (Arquitetura)",
+      "regiao": "Internacional",
+      "inscricoes": "Edição 2027 encerrada em 04/11/2026. PREVISÃO: edição 2028 de junho a novembro/2027",
+      "periodicidade": "Anual",
+      "organizador": "iF Design",
+      "site_label": "ifdesign.com",
+      "site_url": "https://ifdesign.com/en/architecture-call-for-entries"
+    },
+    {
+      "premiacao": "AR Future Projects",
+      "regiao": "Internacional",
+      "inscricoes": "Edição 2027 encerrada em 04/12/2026. PREVISÃO: próxima até dezembro/2027",
+      "periodicidade": "Anual",
+      "organizador": "The Architectural Review",
+      "site_label": "architectural-review.com",
+      "site_url": "https://www.architectural-review.com"
+    },
+    {
+      "premiacao": "Pritzker Architecture Prize",
+      "regiao": "Internacional",
+      "inscricoes": "Sem inscrição (por indicação). PREVISÃO: anúncio em março/2027",
+      "periodicidade": "Anual",
+      "organizador": "Hyatt Foundation",
+      "site_label": "pritzkerprize.com",
+      "site_url": "https://www.pritzkerprize.com"
+    },
+    {
+      "premiacao": "UIA Global Award for Sustainable Architecture",
+      "regiao": "Internacional",
+      "inscricoes": "Edição 2027 encerrada em 30/01/2026; vencedores no 1º semestre/2027",
+      "periodicidade": "A confirmar",
+      "organizador": "União Internacional dos Arquitetos (UIA)",
+      "site_label": "uia-architectes.org",
+      "site_url": "https://www.uia-architectes.org"
+    },
+    {
+      "premiacao": "Mies Crown Hall Americas Prize (MCHAP)",
+      "regiao": "América Latina e Américas",
+      "inscricoes": "Sem inscrição (por indicação). Próximo ciclo a confirmar",
+      "periodicidade": "Bienal",
+      "organizador": "Illinois Institute of Technology (IIT)",
+      "site_label": "mchap.co",
+      "site_url": "https://www.mchap.co"
+    },
+    {
+      "premiacao": "Bienal Ibero-Americana de Arquitetura e Urbanismo (BIAU)",
+      "regiao": "América Latina e Américas",
+      "inscricoes": "XIV edição encerrada (02/07/2026). PREVISÃO: próxima chamada em 2028",
+      "periodicidade": "Bienal",
+      "organizador": "Ministério de Vivienda y Agenda Urbana (Espanha) e CSCAE",
+      "site_label": "ArchDaily (sem site oficial confirmado)",
+      "site_url": "https://www.archdaily.com.br/pt/1182327/biau-a-xiv-bienal-ibero-americana-de-arquitetura-e-urbanismo-publica-os-174-projetos-selecionados-brasilia-2026"
+    },
+    {
+      "premiacao": "Prêmio Oscar Niemeyer para a Arquitetura Latino-Americana",
+      "regiao": "América Latina e Américas",
+      "inscricoes": "Sem inscrição direta (obras premiadas em bienais da rede). Próxima edição a confirmar",
+      "periodicidade": "A confirmar",
+      "organizador": "REDBAAL",
+      "site_label": "ArchDaily (sem site oficial confirmado)",
+      "site_url": "https://www.archdaily.com/1092624/oscar-niemeyer-award-for-latin-american-architecture-sixth-edition"
+    },
+    {
+      "premiacao": "Bienal Panamericana de Arquitetura de Quito",
+      "regiao": "América Latina e Américas",
+      "inscricoes": "XXV edição realizada em 23 a 27/11/2026. PREVISÃO: próxima chamada em 2028",
+      "periodicidade": "Bienal",
+      "organizador": "Colegio de Arquitectos del Ecuador",
+      "site_label": "baq-cae.ec",
+      "site_url": "https://baq-cae.ec"
+    },
+    {
+      "premiacao": "Prêmio APCA – Arquitetura",
+      "regiao": "Nacional",
+      "inscricoes": "Sem inscrição (escolha dos críticos). PREVISÃO: vencedores de 2026 em janeiro/2027",
+      "periodicidade": "Anual",
+      "organizador": "Associação Paulista de Críticos de Arte (APCA)",
+      "site_label": null,
+      "site_url": null
+    },
+    {
+      "premiacao": "Prêmio Obra do Ano – ArchDaily Brasil",
+      "regiao": "Nacional",
+      "inscricoes": "Sem inscrição (voto dos leitores). PREVISÃO: fevereiro a abril/2027",
+      "periodicidade": "Anual",
+      "organizador": "ArchDaily Brasil",
+      "site_label": "archdaily.com.br",
+      "site_url": "https://www.archdaily.com.br"
+    },
+    {
+      "premiacao": "Prêmio Cultural de Arquitetura Corporativa",
+      "regiao": "Nacional",
+      "inscricoes": "1ª edição com inscrições abertas desde julho/2026; prazo no edital",
+      "periodicidade": "A confirmar (1ª edição)",
+      "organizador": "Office Connection e G2 Arte e Cultura",
+      "site_label": "premioarqcorporativa.com.br",
+      "site_url": "https://www.premioarqcorporativa.com.br"
+    },
+    {
+      "premiacao": "Prêmio Gentileza Urbana (IAB/PR)",
+      "regiao": "Nacional",
+      "inscricoes": "Edição 2026 lançada em 30/09/2026; prazo no regulamento",
+      "periodicidade": "A confirmar",
+      "organizador": "IAB – Departamento do Paraná",
+      "site_label": "iabpr.org.br",
+      "site_url": "https://iabpr.org.br"
+    },
+    {
+      "premiacao": "Premiação Nacional IAB",
+      "regiao": "Nacional",
+      "inscricoes": "PREVISÃO: lançamento em setembro/2027",
+      "periodicidade": "A confirmar",
+      "organizador": "Instituto de Arquitetos do Brasil (IAB)",
+      "site_label": "iab.org.br",
+      "site_url": "https://iab.org.br"
+    },
+    {
+      "premiacao": "15ª Bienal Internacional de Arquitetura de São Paulo",
+      "regiao": "Nacional",
+      "inscricoes": "Exposição em setembro e outubro/2027; chamadas a confirmar",
+      "periodicidade": "Bienal",
+      "organizador": "IABsp",
+      "site_label": "bienaldearquitetura.org.br",
+      "site_url": "https://bienaldearquitetura.org.br"
+    },
+    {
+      "premiacao": "Premiação IABsp",
+      "regiao": "Nacional",
+      "inscricoes": "PREVISÃO: outubro e novembro/2027",
+      "periodicidade": "Anual",
+      "organizador": "IAB – Departamento de São Paulo",
+      "site_label": "iabsp.org.br",
+      "site_url": "https://iabsp.org.br"
+    },
+    {
+      "premiacao": "Premiação IAB RJ",
+      "regiao": "Nacional",
+      "inscricoes": "PREVISÃO: até o início de novembro/2027",
+      "periodicidade": "Anual",
+      "organizador": "IAB – Departamento do Rio de Janeiro",
+      "site_label": null,
+      "site_url": null
+    },
+    {
+      "premiacao": "Prêmio Saint-Gobain AsBEA de Arquitetura",
+      "regiao": "Nacional",
+      "inscricoes": "PREVISÃO: próxima edição em 2028 (a 11ª foi de 22/05 a 14/08/2026)",
+      "periodicidade": "Bienal (previsão)",
+      "organizador": "Saint-Gobain e AsBEA",
+      "site_label": "premiosaintgobainasbea.com.br",
+      "site_url": "https://www.premiosaintgobainasbea.com.br"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário de Premiações de Arquitetura e Urbanismo · Cobogó RP</title>
+<meta name="description" content="Premiações nacionais e internacionais de arquitetura e urbanismo, com organizador, periodicidade, site e datas de inscrição.">
+<style>
+  :root{
+    --bg:#f6f4ef; --ink:#1d1c1a; --muted:#6b6862; --line:#d9d5cc; --card:#fffdf9;
+    --int:#2f5d8a; --lat:#b4632a; --nac:#3f7a4f; --prev:#8a6d1f; --prev-bg:#f3ead2;
+    --ok:#2f6b45; --ok-bg:#dfeee3; --ind:#5d5a86; --ind-bg:#e6e5f2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:48px 24px 64px}
+  header{border-bottom:1px solid var(--ink);padding-bottom:24px;margin-bottom:28px}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(30px,5vw,48px);
+    line-height:1.1;margin:10px 0 14px;letter-spacing:-.01em}
+  .lead{max-width:720px;color:var(--muted);margin:0}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+    padding:7px 14px;font-size:14px;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .search{flex:1;min-width:200px;border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:8px 16px;font-size:14px}
+  .count{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .list{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:2.2fr 2.6fr 1.6fr;gap:20px;padding:18px 4px;
+    border-bottom:1px solid var(--line)}
+  .name{font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.25;margin:0 0 6px}
+  .meta{font-size:13px;color:var(--muted)}
+  .region{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    font-weight:600;margin-bottom:6px}
+  .region.int{color:var(--int)} .region.lat{color:var(--lat)} .region.nac{color:var(--nac)}
+  .badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+    padding:2px 8px;border-radius:4px;margin-bottom:6px}
+  .badge.prev{color:var(--prev);background:var(--prev-bg)}
+  .badge.ok{color:var(--ok);background:var(--ok-bg)}
+  .badge.ind{color:var(--ind);background:var(--ind-bg)}
+  .insc{font-size:15px}
+  .site a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+  .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+  .note{margin-top:28px;font-size:13px;color:var(--muted);max-width:760px}
+  footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+  @media (max-width:760px){
+    .row{grid-template-columns:1fr;gap:10px}
+    .wrap{padding:32px 18px 48px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Cobogó RP · Calendário</div>
+    <h1>Premiações de Arquitetura e Urbanismo</h1>
+    <p class="lead">Premiações nacionais, latino-americanas e internacionais, com organizador, periodicidade, site oficial e datas de inscrição. <span id="updated"></span></p>
+  </header>
+
+  <div class="controls" role="toolbar" aria-label="Filtros">
+    <button class="chip" data-region="" aria-pressed="true">Todas</button>
+    <button class="chip" data-region="Internacional" aria-pressed="false">Internacionais</button>
+    <button class="chip" data-region="América Latina e Américas" aria-pressed="false">América Latina e Américas</button>
+    <button class="chip" data-region="Nacional" aria-pressed="false">Nacionais</button>
+    <input class="search" type="search" placeholder="Buscar por nome ou organizador" aria-label="Buscar">
+  </div>
+
+  <div class="count" id="count"></div>
+  <div class="list" id="list"></div>
+
+  <p class="note"><strong>Previsão</strong> indica uma estimativa feita com base no calendário da edição anterior, enquanto o organizador não divulga as datas oficiais. <strong>Confirmado</strong> indica data publicada pelo organizador. <strong>Por indicação</strong> indica prêmios que não recebem inscrição. Confirme sempre no site oficial antes de inscrever um projeto.</p>
+
+  <footer>Mapeamento mantido pela Cobogó RP · Atualização semanal</footer>
+</div>
+
+<script>
+(function(){
+  var data = [], region = "", query = "";
+  var listEl = document.getElementById("list"), countEl = document.getElementById("count");
+
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+  function status(t){
+    var s = (t || "").toLowerCase();
+    if (s.indexOf("sem inscrição") === 0) return ["ind","Por indicação"];
+    if (s.indexOf("previsão") !== -1 || s.indexOf("a confirmar") !== -1) return ["prev","Previsão"];
+    return ["ok","Confirmado"];
+  }
+  function regClass(r){ return r === "Internacional" ? "int" : (r === "Nacional" ? "nac" : "lat"); }
+
+  function render(){
+    var q = query.toLowerCase();
+    var items = data.filter(function(d){
+      if (region && d.regiao !== region) return false;
+      if (q && (d.premiacao + " " + d.organizador).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    countEl.textContent = items.length + (items.length === 1 ? " premiação" : " premiações");
+    listEl.innerHTML = items.map(function(d){
+      var st = status(d.inscricoes);
+      var site = d.site_url
+        ? '<a href="' + esc(d.site_url) + '" target="_blank" rel="noopener">' + esc(d.site_label) + '</a>'
+        : esc(d.site_label || "A confirmar");
+      return '<div class="row">' +
+        '<div><span class="region ' + regClass(d.regiao) + '">' + esc(d.regiao) + '</span>' +
+          '<h2 class="name">' + esc(d.premiacao) + '</h2>' +
+          '<div class="meta">' + esc(d.organizador) + '</div></div>' +
+        '<div><span class="badge ' + st[0] + '">' + st[1] + '</span>' +
+          '<div class="insc">' + esc(d.inscricoes) + '</div></div>' +
+        '<div><span class="label">Periodicidade</span><div class="meta" style="color:var(--ink)">' + esc(d.periodicidade) + '</div>' +
+          '<span class="label" style="margin-top:8px">Site</span><div class="site">' + site + '</div></div>' +
+      '</div>';
+    }).join("");
+  }
+
+  document.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll(".chip").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true"); region = b.getAttribute("data-region"); render();
+    });
+  });
+  document.querySelector(".search").addEventListener("input", function(e){ query = e.target.value; render(); });
+
+  fetch("data.json", {cache:"no-store"}).then(function(r){ return r.json(); }).then(function(j){
+    data = j.premiacoes || [];
+    if (j.atualizado_em) document.getElementById("updated").textContent = "Atualizado em " + j.atualizado_em + ".";
+    render();
+  }).catch(function(){
+    listEl.innerHTML = '<p class="meta" style="padding:18px 0">Não foi possível carregar o calendário. Tente recarregar a página.</p>';
+  });
+})();
+</script>
+</body>
+</html>
