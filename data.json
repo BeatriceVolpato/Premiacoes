@@ -8,16 +8,18 @@
       "periodicidade": "Bienal (International Prize)",
       "organizador": "Royal Institute of British Architects (RIBA)",
       "site_label": "riba.org",
-      "site_url": "https://www.riba.org/explore/awards/"
+      "site_url": "https://www.riba.org/explore/awards/",
+      "situacao": "Aberta"
     },
     {
       "premiacao": "Architizer A+Awards",
       "regiao": "Internacional",
-      "inscricoes": "Prazo principal encerrado em 04/12/2026. PREVISÃO: prazo final no fim de janeiro/2027 e prorrogado no fim de fevereiro/2027",
+      "inscricoes": "Abertas: prazo final em 22/01/2027 e prorrogado em 19/02/2027 (antecipado e principal já encerrados)",
       "periodicidade": "Anual",
       "organizador": "Architizer",
       "site_label": "awards.architizer.com",
-      "site_url": "https://awards.architizer.com"
+      "site_url": "https://awards.architizer.com",
+      "situacao": "Aberta"
     },
     {
       "premiacao": "ArchDaily Building of the Year",
@@ -26,7 +28,8 @@
       "periodicidade": "Anual",
       "organizador": "ArchDaily",
       "site_label": "boty.archdaily.com",
-      "site_url": "https://boty.archdaily.com"
+      "site_url": "https://boty.archdaily.com",
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "Dezeen Awards",
@@ -35,7 +38,8 @@
       "periodicidade": "Anual",
       "organizador": "Dezeen",
       "site_label": "dezeen.com/awards",
-      "site_url": "https://www.dezeen.com/awards/"
+      "site_url": "https://www.dezeen.com/awards/",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "World Architecture Festival (WAF)",
@@ -44,7 +48,8 @@
       "periodicidade": "Anual",
       "organizador": "World Architecture Festival",
       "site_label": "worldarchitecturefestival.com",
-      "site_url": "https://www.worldarchitecturefestival.com"
+      "site_url": "https://www.worldarchitecturefestival.com",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "ICONIC AWARDS: Innovative Architecture",
@@ -53,7 +58,8 @@
       "periodicidade": "Anual",
       "organizador": "German Design Council",
       "site_label": "german-design-council.de",
-      "site_url": "https://www.german-design-council.de"
+      "site_url": "https://www.german-design-council.de",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "AR House",
@@ -62,7 +68,8 @@
       "periodicidade": "Anual",
       "organizador": "The Architectural Review",
       "site_label": "architectural-review.com",
-      "site_url": "https://www.architectural-review.com"
+      "site_url": "https://www.architectural-review.com",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "Prix Versailles",
@@ -71,7 +78,8 @@
       "periodicidade": "Anual",
       "organizador": "World Prix Versailles Organization",
       "site_label": "prix-versailles.com",
-      "site_url": "https://www.prix-versailles.com"
+      "site_url": "https://www.prix-versailles.com",
+      "situacao": "A confirmar"
     },
     {
       "premiacao": "iF Design Award (Arquitetura)",
@@ -80,7 +88,8 @@
       "periodicidade": "Anual",
       "organizador": "iF Design",
       "site_label": "ifdesign.com",
-      "site_url": "https://ifdesign.com/en/architecture-call-for-entries"
+      "site_url": "https://ifdesign.com/en/architecture-call-for-entries",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "AR Future Projects",
@@ -89,7 +98,8 @@
       "periodicidade": "Anual",
       "organizador": "The Architectural Review",
       "site_label": "architectural-review.com",
-      "site_url": "https://www.architectural-review.com"
+      "site_url": "https://www.architectural-review.com",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "Pritzker Architecture Prize",
@@ -98,7 +108,8 @@
       "periodicidade": "Anual",
       "organizador": "Hyatt Foundation",
       "site_label": "pritzkerprize.com",
-      "site_url": "https://www.pritzkerprize.com"
+      "site_url": "https://www.pritzkerprize.com",
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "UIA Global Award for Sustainable Architecture",
@@ -107,7 +118,8 @@
       "periodicidade": "A confirmar",
       "organizador": "União Internacional dos Arquitetos (UIA)",
       "site_label": "uia-architectes.org",
-      "site_url": "https://www.uia-architectes.org"
+      "site_url": "https://www.uia-architectes.org",
+      "situacao": "Encerrada"
     },
     {
       "premiacao": "Mies Crown Hall Americas Prize (MCHAP)",
@@ -116,7 +128,8 @@
       "periodicidade": "Bienal",
       "organizador": "Illinois Institute of Technology (IIT)",
       "site_label": "mchap.co",
-      "site_url": "https://www.mchap.co"
+      "site_url": "https://www.mchap.co",
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "Bienal Ibero-Americana de Arquitetura e Urbanismo (BIAU)",
@@ -125,7 +138,8 @@
       "periodicidade": "Bienal",
       "organizador": "Ministério de Vivienda y Agenda Urbana (Espanha) e CSCAE",
       "site_label": "ArchDaily (sem site oficial confirmado)",
-      "site_url": "https://www.archdaily.com.br/pt/1182327/biau-a-xiv-bienal-ibero-americana-de-arquitetura-e-urbanismo-publica-os-174-projetos-selecionados-brasilia-2026"
+      "site_url": "https://www.archdaily.com.br/pt/1182327/biau-a-xiv-bienal-ibero-americana-de-arquitetura-e-urbanismo-publica-os-174-projetos-selecionados-brasilia-2026",
+      "situacao": "Encerrada"
     },
     {
       "premiacao": "Prêmio Oscar Niemeyer para a Arquitetura Latino-Americana",
@@ -134,7 +148,8 @@
       "periodicidade": "A confirmar",
       "organizador": "REDBAAL",
       "site_label": "ArchDaily (sem site oficial confirmado)",
-      "site_url": "https://www.archdaily.com/1092624/oscar-niemeyer-award-for-latin-american-architecture-sixth-edition"
+      "site_url": "https://www.archdaily.com/1092624/oscar-niemeyer-award-for-latin-american-architecture-sixth-edition",
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "Bienal Panamericana de Arquitetura de Quito",
@@ -143,7 +158,8 @@
       "periodicidade": "Bienal",
       "organizador": "Colegio de Arquitectos del Ecuador",
       "site_label": "baq-cae.ec",
-      "site_url": "https://baq-cae.ec"
+      "site_url": "https://baq-cae.ec",
+      "situacao": "Encerrada"
     },
     {
       "premiacao": "Prêmio APCA – Arquitetura",
@@ -152,7 +168,8 @@
       "periodicidade": "Anual",
       "organizador": "Associação Paulista de Críticos de Arte (APCA)",
       "site_label": null,
-      "site_url": null
+      "site_url": null,
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "Prêmio Obra do Ano – ArchDaily Brasil",
@@ -161,7 +178,8 @@
       "periodicidade": "Anual",
       "organizador": "ArchDaily Brasil",
       "site_label": "archdaily.com.br",
-      "site_url": "https://www.archdaily.com.br"
+      "site_url": "https://www.archdaily.com.br",
+      "situacao": "Por indicação"
     },
     {
       "premiacao": "Prêmio Cultural de Arquitetura Corporativa",
@@ -170,7 +188,8 @@
       "periodicidade": "A confirmar (1ª edição)",
       "organizador": "Office Connection e G2 Arte e Cultura",
       "site_label": "premioarqcorporativa.com.br",
-      "site_url": "https://www.premioarqcorporativa.com.br"
+      "site_url": "https://www.premioarqcorporativa.com.br",
+      "situacao": "A confirmar"
     },
     {
       "premiacao": "Prêmio Gentileza Urbana (IAB/PR)",
@@ -179,7 +198,8 @@
       "periodicidade": "A confirmar",
       "organizador": "IAB – Departamento do Paraná",
       "site_label": "iabpr.org.br",
-      "site_url": "https://iabpr.org.br"
+      "site_url": "https://iabpr.org.br",
+      "situacao": "A confirmar"
     },
     {
       "premiacao": "Premiação Nacional IAB",
@@ -188,7 +208,8 @@
       "periodicidade": "A confirmar",
       "organizador": "Instituto de Arquitetos do Brasil (IAB)",
       "site_label": "iab.org.br",
-      "site_url": "https://iab.org.br"
+      "site_url": "https://iab.org.br",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "15ª Bienal Internacional de Arquitetura de São Paulo",
@@ -197,7 +218,8 @@
       "periodicidade": "Bienal",
       "organizador": "IABsp",
       "site_label": "bienaldearquitetura.org.br",
-      "site_url": "https://bienaldearquitetura.org.br"
+      "site_url": "https://bienaldearquitetura.org.br",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "Premiação IABsp",
@@ -206,7 +228,8 @@
       "periodicidade": "Anual",
       "organizador": "IAB – Departamento de São Paulo",
       "site_label": "iabsp.org.br",
-      "site_url": "https://iabsp.org.br"
+      "site_url": "https://iabsp.org.br",
+      "situacao": "A abrir"
     },
     {
       "premiacao": "Premiação IAB RJ",
@@ -215,7 +238,8 @@
       "periodicidade": "Anual",
       "organizador": "IAB – Departamento do Rio de Janeiro",
       "site_label": null,
-      "site_url": null
+      "site_url": null,
+      "situacao": "A abrir"
     },
     {
       "premiacao": "Prêmio Saint-Gobain AsBEA de Arquitetura",
@@ -224,7 +248,8 @@
       "periodicidade": "Bienal (previsão)",
       "organizador": "Saint-Gobain e AsBEA",
       "site_label": "premiosaintgobainasbea.com.br",
-      "site_url": "https://www.premiosaintgobainasbea.com.br"
+      "site_url": "https://www.premiosaintgobainasbea.com.br",
+      "situacao": "Encerrada"
     }
   ]
 }

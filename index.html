@@ -40,6 +40,11 @@
   .badge.prev{color:var(--prev);background:var(--prev-bg)}
   .badge.ok{color:var(--ok);background:var(--ok-bg)}
   .badge.ind{color:var(--ind);background:var(--ind-bg)}
+  .badge.enc{color:#9a3b32;background:#f4e1de}
+  .badge.conf{color:var(--muted);background:#ebe8e1}
+  .filters{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}
+  .filters .controls{margin-bottom:0}
+  .flabel{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);width:72px}
   .insc{font-size:15px}
   .site a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
   .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
@@ -59,48 +64,57 @@
     <p class="lead">Premiações nacionais, latino-americanas e internacionais, com organizador, periodicidade, site oficial e datas de inscrição. <span id="updated"></span></p>
   </header>
 
-  <div class="controls" role="toolbar" aria-label="Filtros">
-    <button class="chip" data-region="" aria-pressed="true">Todas</button>
-    <button class="chip" data-region="Internacional" aria-pressed="false">Internacionais</button>
-    <button class="chip" data-region="América Latina e Américas" aria-pressed="false">América Latina e Américas</button>
-    <button class="chip" data-region="Nacional" aria-pressed="false">Nacionais</button>
-    <input class="search" type="search" placeholder="Buscar por nome ou organizador" aria-label="Buscar">
+  <div class="filters">
+    <div class="controls" role="toolbar" aria-label="Região">
+      <span class="flabel">Região</span>
+      <button class="chip" data-group="regiao" data-value="" aria-pressed="true">Todas</button>
+      <button class="chip" data-group="regiao" data-value="Internacional" aria-pressed="false">Internacionais</button>
+      <button class="chip" data-group="regiao" data-value="América Latina e Américas" aria-pressed="false">América Latina e Américas</button>
+      <button class="chip" data-group="regiao" data-value="Nacional" aria-pressed="false">Nacionais</button>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Situação">
+      <span class="flabel">Situação</span>
+      <button class="chip" data-group="situacao" data-value="" aria-pressed="true">Todas</button>
+      <button class="chip" data-group="situacao" data-value="Aberta" aria-pressed="false">Abertas</button>
+      <button class="chip" data-group="situacao" data-value="A abrir" aria-pressed="false">A abrir</button>
+      <button class="chip" data-group="situacao" data-value="A confirmar" aria-pressed="false">A confirmar</button>
+      <button class="chip" data-group="situacao" data-value="Encerrada" aria-pressed="false">Encerradas</button>
+      <button class="chip" data-group="situacao" data-value="Por indicação" aria-pressed="false">Por indicação</button>
+    </div>
+    <div class="controls"><input class="search" type="search" placeholder="Buscar por nome ou organizador" aria-label="Buscar"></div>
   </div>
 
   <div class="count" id="count"></div>
   <div class="list" id="list"></div>
 
-  <p class="note"><strong>Previsão</strong> indica uma estimativa feita com base no calendário da edição anterior, enquanto o organizador não divulga as datas oficiais. <strong>Confirmado</strong> indica data publicada pelo organizador. <strong>Por indicação</strong> indica prêmios que não recebem inscrição. Confirme sempre no site oficial antes de inscrever um projeto.</p>
+  <p class="note"><strong>Aberta</strong>: inscrições abertas agora. <strong>A abrir</strong>: próxima edição prevista para os próximos meses. <strong>A confirmar</strong>: edição em curso sem prazo confirmado. <strong>Encerrada</strong>: edição encerrada, próxima só mais adiante. <strong>Por indicação</strong>: não recebe inscrição. Datas marcadas como <strong>PREVISÃO</strong> são estimativas feitas com base no calendário da edição anterior. Confirme sempre no site oficial antes de inscrever um projeto.</p>
 
   <footer>Mapeamento mantido pela Cobogó RP · Atualização semanal</footer>
 </div>
 
 <script>
 (function(){
-  var data = [], region = "", query = "";
+  var data = [], sel = {regiao:"", situacao:""}, query = "";
   var listEl = document.getElementById("list"), countEl = document.getElementById("count");
 
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 
-  function status(t){
-    var s = (t || "").toLowerCase();
-    if (s.indexOf("sem inscrição") === 0) return ["ind","Por indicação"];
-    if (s.indexOf("previsão") !== -1 || s.indexOf("a confirmar") !== -1) return ["prev","Previsão"];
-    return ["ok","Confirmado"];
-  }
+  var SIT = {"Aberta":"ok","A abrir":"prev","A confirmar":"conf","Encerrada":"enc","Por indicação":"ind"};
+  function status(d){ var c = SIT[d.situacao] || "conf"; return [c, d.situacao || "A confirmar"]; }
   function regClass(r){ return r === "Internacional" ? "int" : (r === "Nacional" ? "nac" : "lat"); }
 
   function render(){
     var q = query.toLowerCase();
     var items = data.filter(function(d){
-      if (region && d.regiao !== region) return false;
+      if (sel.regiao && d.regiao !== sel.regiao) return false;
+      if (sel.situacao && d.situacao !== sel.situacao) return false;
       if (q && (d.premiacao + " " + d.organizador).toLowerCase().indexOf(q) === -1) return false;
       return true;
     });
     countEl.textContent = items.length + (items.length === 1 ? " premiação" : " premiações");
     listEl.innerHTML = items.map(function(d){
-      var st = status(d.inscricoes);
+      var st = status(d);
       var site = d.site_url
         ? '<a href="' + esc(d.site_url) + '" target="_blank" rel="noopener">' + esc(d.site_label) + '</a>'
         : esc(d.site_label || "A confirmar");
@@ -113,13 +127,14 @@
         '<div><span class="label">Periodicidade</span><div class="meta" style="color:var(--ink)">' + esc(d.periodicidade) + '</div>' +
           '<span class="label" style="margin-top:8px">Site</span><div class="site">' + site + '</div></div>' +
       '</div>';
-    }).join("");
+    }).join("") || '<p class="meta" style="padding:18px 0">Nenhuma premiação com esses filtros.</p>';
   }
 
   document.querySelectorAll(".chip").forEach(function(b){
     b.addEventListener("click", function(){
-      document.querySelectorAll(".chip").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      b.setAttribute("aria-pressed","true"); region = b.getAttribute("data-region"); render();
+      var g = b.getAttribute("data-group");
+      document.querySelectorAll('.chip[data-group="' + g + '"]').forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true"); sel[g] = b.getAttribute("data-value"); render();
     });
   });
   document.querySelector(".search").addEventListener("input", function(e){ query = e.target.value; render(); });
