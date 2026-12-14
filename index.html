@@ -112,7 +112,7 @@
 
   <p class="note"><strong>Aberta</strong>: inscrições abertas agora. <strong>A abrir</strong>: próxima edição prevista para os próximos meses. <strong>A confirmar</strong>: edição em curso sem prazo confirmado. <strong>Encerrada</strong>: edição encerrada, próxima só mais adiante. <strong>Por indicação</strong>: não recebe inscrição. Datas marcadas como <strong>PREVISÃO</strong> são estimativas feitas com base no calendário da edição anterior. Confirme sempre no site oficial antes de inscrever um projeto.</p>
 
-  <footer><strong>Cobogó Relações Públicas</strong><br>Mapeamento mantido pela Cobogó RP · Atualização semanal</footer>
+  <footer><strong>Cobogó Relações Públicas</strong><br>Mapeamento mantido pela Cobogó RP · Atualizado toda segunda-feira</footer>
 </div>
 
 <script>
@@ -164,7 +164,7 @@
 
   fetch("data.json", {cache:"no-store"}).then(function(r){ return r.json(); }).then(function(j){
     data = j.premiacoes || [];
-    if (j.atualizado_em) document.getElementById("updated").textContent = "Atualizado em " + j.atualizado_em + ".";
+    if (j.atualizado_em) document.getElementById("updated").textContent = "Atualizado em " + j.atualizado_em + ". Novas atualizações toda segunda-feira.";
     render();
   }).catch(function(){
     listEl.innerHTML = '<p class="meta" style="padding:18px 0">Não foi possível carregar o calendário. Tente recarregar a página.</p>';
